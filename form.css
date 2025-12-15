@@ -1,0 +1,110 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 40px 20px;
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+form {
+    max-width: 520px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 11px 12px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #798ff1;
+    box-shadow: 0 0 5px rgba(115, 138, 240, 0.5);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-top: 10px;
+    margin-right: 6px;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:disabled {
+    background: #b5b5b5;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: #e63946;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+#summary {
+    max-width: 520px;
+    margin: 25px auto;
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 14px;
+    border-left: 6px solid #667eea;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+#summary h3 {
+    margin-top: 0;
+    color: #667eea;
+    font-size: 22px;
+}
+
+#summary p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #333;
+}

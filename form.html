@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+           
+</head>
+<body>
+    <h2 style="text-align:center; margin-bottom:20px;">
+        Registration Form
+    </h2>
+    <form id="regForm">
+        
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName">
+        <div class="error" id="firstNameError"></div>
+
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName">
+        <div class="error" id="lastNameError"></div>
+
+        <label for="surname">Surname/Family Name:</label>
+        <input type="text" id="surname">
+        <div class="error" id="surnameError"></div>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email">
+        <div class="error" id="emailError"></div>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password">
+        <div class="error" id="passwordError"></div>
+
+        <label for="confirmPassword">Confirm Password:</label>
+        <input type="password" id="confirmPassword">
+        <div class="error" id="confirmPasswordError"></div>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <div class="error" id="genderError"></div>
+
+        <label for="country">Country:</label>
+        <select id="country">
+            <option value="">Select Country</option>
+            <option value="Australia">Australia</option>
+            <option value="Brazil">Brazil</option>
+            <option value="Canada">Canada</option>
+            <option value="China">China</option>
+            <option value="France">France</option>
+            <option value="Germany">Germany</option>
+            <option value="India">India</option>
+            <option value="Pakistan">Pakistan</option>
+            <option value="UK">United Kingdom</option>
+            <option value="USA">United States</option>
+        </select>
+        <div class="error" id="countryError"></div>
+
+        
+        <input type="checkbox" id="terms"> I agree to the Terms and Conditions
+        <div class="error" id="termsError"></div>
+
+        <button type="submit" id="submitBtn">Submit</button>
+        </form>
+
+        <div id="summary"></div>
+
+    <script src="form.js"></script>
+    
+</body>
+</html>
+
+
+
